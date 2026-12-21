@@ -1,5 +1,9 @@
 # Tao Lab (เต่าแล็บ)
 
+<p align="center">
+  <img src="https://r2.taolab.app/misc/kumi745.avif" alt="คุมิ" width="300">
+</p>
+
 Experiments, tools, and weird little web toys from **Tao Pundit (ชมรมเต่าบัณฑิต)**'s underground lab.
 
 Most of our source code stays private while we break things behind the scenes, so this page serves as the front desk for what is actually live and usable.
